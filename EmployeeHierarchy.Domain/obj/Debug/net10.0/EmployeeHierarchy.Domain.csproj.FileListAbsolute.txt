@@ -1,0 +1,60 @@
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.deps.json
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\refint\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\ref\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.deps.json
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\refint\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\ref\EmployeeHierarchy.Domain.dll
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.deps.json
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.csproj.AssemblyReference.cache
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.AssemblyInfo.cs
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\refint\EmployeeHierarchy.Domain.dll
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\ref\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.deps.json
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.csproj.AssemblyReference.cache
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.AssemblyInfoInputs.cache
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.AssemblyInfo.cs
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\refint\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\ref\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.deps.json
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\bin\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\refint\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Domain\obj\Debug\net10.0\ref\EmployeeHierarchy.Domain.dll

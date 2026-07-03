@@ -1,0 +1,85 @@
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.deps.json
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.pdb
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Application.dll
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Application.pdb
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\Employee.0C3DB1DE.Up2Date
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\refint\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.pdb
+C:\Users\DELL\OneDrive\Desktop\WHOLE\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\ref\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.deps.json
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.pdb
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Application.dll
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Application.pdb
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\Employee.0C3DB1DE.Up2Date
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\refint\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.pdb
+C:\Users\DELL\OneDrive\Desktop\employee\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\ref\EmployeeHierarchy.Persistence.dll
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.deps.json
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.dll
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.pdb
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Application.dll
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Application.pdb
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.csproj.AssemblyReference.cache
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.AssemblyInfo.cs
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\Employee.0C3DB1DE.Up2Date
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.dll
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\refint\EmployeeHierarchy.Persistence.dll
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.pdb
+C:\Users\hp\Downloads\Telegram Desktop\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\ref\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.deps.json
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.pdb
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Application.dll
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Application.pdb
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.csproj.AssemblyReference.cache
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.AssemblyInfoInputs.cache
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.AssemblyInfo.cs
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\Employee.0C3DB1DE.Up2Date
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\refint\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.pdb
+C:\Users\DELL\Downloads\Telegram Desktop\peragoF\perago\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\ref\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.deps.json
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Persistence.pdb
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Application.dll
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Domain.dll
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Domain.pdb
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\bin\Debug\net10.0\EmployeeHierarchy.Application.pdb
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\Employee.0C3DB1DE.Up2Date
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\refint\EmployeeHierarchy.Persistence.dll
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\EmployeeHierarchy.Persistence.pdb
+C:\Users\DELL\OneDrive\Desktop\employeeee2\perago\EmployeeHierarchy.Persistence\obj\Debug\net10.0\ref\EmployeeHierarchy.Persistence.dll
